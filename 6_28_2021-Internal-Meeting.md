@@ -1,0 +1,10 @@
+- Dev Hack demo submissions on the peers tab cohorts (Restructure Issue #109)
+    - Want to make sure that we can display the demo submissions to show off the platform
+    - **Need to add admin to cohort (Dev site only)**
+        - Put opendigital account in a cohort
+- Adding tab to participants navigation bar (Restructure Issue #106)
+    - Need to add a tab to make sure we can display different things to students based on cohorts
+        - EX: Notebooks VS Summaries
+- Exploring bringing JupyterHub to RCAC (Issue #2)
+    - Utilize GPUs
+    - Need to explore how to migrate the hub over to their servers and make sure students can access their servers respectively
