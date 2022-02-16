@@ -61,7 +61,6 @@ what is exploration and abstraction in this setting ?
 
 What is the experiment and hypothesis ? 
 
-Ending notes:
 
 What are we gonna show to participants ? 
 
@@ -78,4 +77,28 @@ E - > Learning survey, comprehension
 Abstraction have nothing to do if participant move or not. 
 
 Notebook + summaries: 
+
+Ending notes:
+
+Elizabeth will make a two page description(hypothesis) from the discussion we had.
+
+notebook + explanation - > exploration would be deviate from the linear regression, function difference( if participants are defining their own functions which means uniqueness)
+
+
+Metrics:
+Individual exploration 
+uniqueness 
+Breadth 
+
+Hyp 1 : Abstraction will increase the metrics
+Hyp2: level of uniqueness, 
+HYP3: Diversity, they will try more models
+
+
+multiple distance metrics, how much difference is between the model code and participant code 
+
+scoring 
+
+reach RCAC for some kind of badge/certificate for the participants. 
+
 
