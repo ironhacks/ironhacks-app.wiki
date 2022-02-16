@@ -75,5 +75,7 @@ E - > Are we doing this for learning progression ? Dr. B - > Comprehension,
 
 E - > Learning survey, comprehension 
 
+Abstraction have nothing to do if participant move or not. 
 
+Notebook + summaries: 
 
