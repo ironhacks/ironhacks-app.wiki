@@ -105,4 +105,4 @@ survey design, whitelist (feature)
 
 script for sampling - new feature
 
-stackoverflow in ironhacks - exploration engine - keyword + content, accuracy of different ML models from technical point of view and, time series modelling
+stackoverflow in ironhacks - exploration engine - keyword + content, accuracy of different ML models from technical point of view and, time series modelling, similarity learning
